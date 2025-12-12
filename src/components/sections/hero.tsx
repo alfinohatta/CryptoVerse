@@ -7,7 +7,7 @@ export default function Hero() {
       <div 
         className="absolute inset-0 bg-transparent"
         style={{
-          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(271, 76%, 53%, 0.1), transparent 70%)',
+          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(var(--primary), 0.1), transparent 70%)',
         }}
       />
 
@@ -15,7 +15,7 @@ export default function Hero() {
         <div className="flex flex-col items-center space-y-8" style={{ transform: 'rotateX(15deg) translateZ(100px)' }}>
           <div 
             className="text-transparent bg-clip-text bg-gradient-to-r from-gray-200 to-white"
-            style={{ textShadow: '0 2px 15px hsla(271, 76%, 53%, 0.5), 0 0 5px white' }}
+            style={{ textShadow: '0 2px 15px hsla(var(--primary), 0.5), 0 0 5px white' }}
           >
             <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl !leading-[1.15]">
               Your Gateway to the Digital Economy
@@ -25,7 +25,7 @@ export default function Hero() {
             CryptoVerse is the premier platform for Latin America to securely buy, sell, and manage digital assets. We empower you to navigate the future of finance with confidence and ease.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-[0_4px_15px_hsla(271,76%,53%,0.4),0_0_0_2px_hsla(271,76%,53%,0.6)] hover:shadow-[0_6px_20px_hsla(271,76%,53%,0.5),0_0_0_2px_hsla(271,76%,53%,0.8)] transition-all duration-300">
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-[0_4px_15px_hsla(var(--primary),0.4),0_0_0_2px_hsla(var(--primary),0.6)] hover:shadow-[0_6px_20px_hsla(var(--primary),0.5),0_0_0_2px_hsla(var(--primary),0.8)] transition-all duration-300">
               Create Your Account
             </Button>
             <Button size="lg" variant="secondary" className="shadow-lg hover:shadow-xl transition-shadow">
