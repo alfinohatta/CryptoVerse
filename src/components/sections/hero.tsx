@@ -25,18 +25,18 @@ export default function Hero() {
             style={{ textShadow: '0 0 25px hsla(var(--primary), 0.4), 0 0 50px hsla(var(--accent), 0.3)' }}
           >
             <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl !leading-[1.15]">
-              Gerbang Anda Menuju Ekonomi Digital
+              Masa Depan Keuangan Digital
             </h1>
           </div>
           <p className="max-w-[700px] text-lg md:text-xl text-neutral-300 [text-wrap:balance]">
-            CryptoVerse adalah platform utama bagi Amerika Latin untuk membeli, menjual, dan mengelola aset digital secara aman. Kami memberdayakan Anda untuk menavigasi masa depan keuangan dengan percaya diri dan mudah.
+            Jelajahi dunia aset digital dengan mudah dan percaya diri. Kami memberdayakan Anda dengan alat dan wawasan untuk menavigasi ekonomi masa depan.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-[0_0_20px_hsla(var(--primary),0.5)] hover:shadow-[0_0_30px_hsla(var(--primary),0.7)] transition-all duration-300 transform hover:scale-105">
-              Buat Akun Anda
+              Mulai Sekarang
             </Button>
             <Button size="lg" variant="secondary" className="shadow-lg hover:shadow-xl transition-shadow transform hover:scale-105">
-              Temukan Layanan Kami
+              Pelajari Lebih Lanjut
             </Button>
           </div>
         </div>
