@@ -1,7 +1,5 @@
-import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const events = [
   {
@@ -35,19 +33,8 @@ export default function Events() {
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 md:grid-cols-2 mt-12">
           {events.map((event) => {
-            const image = PlaceHolderImages.find(img => img.id === event.id);
             return (
               <Card key={event.title}>
-                {image && (
-                  <Image
-                    src={image.imageUrl}
-                    alt={event.title}
-                    width={600}
-                    height={400}
-                    className="rounded-t-lg object-cover w-full aspect-[16/9]"
-                    data-ai-hint={image.imageHint}
-                  />
-                )}
                 <CardHeader>
                   <CardTitle>{event.title}</CardTitle>
                   <CardDescription>{event.date} • {event.location}</CardDescription>

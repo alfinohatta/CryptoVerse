@@ -1,22 +1,8 @@
-import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function Hero() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === "hero-background");
-
   return (
     <section id="home" className="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center text-center text-white overflow-hidden">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover"
-          data-ai-hint={heroImage.imageHint}
-          priority
-        />
-      )}
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 container px-4 md:px-6">
         <div className="flex flex-col items-center space-y-6">

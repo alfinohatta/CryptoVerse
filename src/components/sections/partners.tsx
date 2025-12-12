@@ -1,16 +1,6 @@
-import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-
-const partnerIds = [
-  "partner-logo-1",
-  "partner-logo-2",
-  "partner-logo-3",
-  "partner-logo-4",
-  "partner-logo-5",
-];
 
 export default function Partners() {
-  const partners = PlaceHolderImages.filter(img => partnerIds.includes(img.id));
+  const partnerLogos = ["Partner 1", "Partner 2", "Partner 3", "Partner 4", "Partner 5"];
 
   return (
     <section id="partners" className="bg-secondary/50">
@@ -25,16 +15,9 @@ export default function Partners() {
         </div>
         <div className="mx-auto mt-12">
           <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12 lg:gap-16">
-            {partners.map(partner => (
-              <div key={partner.id} className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
-                <Image
-                  src={partner.imageUrl}
-                  alt={partner.description}
-                  width={160}
-                  height={40}
-                  className="object-contain"
-                  data-ai-hint={partner.imageHint}
-                />
+            {partnerLogos.map(name => (
+              <div key={name} className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all text-xl font-semibold">
+                {name}
               </div>
             ))}
           </div>

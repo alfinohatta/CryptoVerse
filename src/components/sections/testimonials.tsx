@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Carousel,
@@ -7,26 +6,22 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 
 const testimonials = [
   {
     name: "Carlos R.",
     role: "Software Developer, Mexico",
-    avatarId: "avatar-1",
     text: "CryptoVerse made my first crypto investment a breeze. The 3D visuals are not just cool, they're actually helpful for understanding the ecosystem. Highly recommended!",
   },
   {
     name: "Sofia L.",
     role: "Freelancer, Argentina",
-    avatarId: "avatar-2",
     text: "The cross-border transfer simulator is a game-changer. I can finally predict fees and rates accurately before sending money abroad. The integration with Buenbit is seamless.",
   },
   {
     name: "Mateo G.",
     role: "Day Trader, Peru",
-    avatarId: "avatar-3",
     text: "As an active trader, I need a platform that's fast and reliable. CryptoVerse delivers. The AI summaries for new tokens save me hours of research time each week.",
   },
 ];
@@ -53,7 +48,6 @@ export default function Testimonials() {
         >
           <CarouselContent>
             {testimonials.map((testimonial, index) => {
-                const avatar = PlaceHolderImages.find(img => img.id === testimonial.avatarId);
                 return (
                     <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                         <div className="p-1 h-full">
@@ -65,7 +59,6 @@ export default function Testimonials() {
                             </CardContent>
                             <div className="flex items-center gap-4 p-6 pt-0">
                                 <Avatar>
-                                    {avatar && <AvatarImage src={avatar.imageUrl} alt={testimonial.name} data-ai-hint={avatar.imageHint} />}
                                     <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                                 </Avatar>
                                 <div>
