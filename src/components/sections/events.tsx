@@ -4,24 +4,24 @@ import { Button } from "@/components/ui/button";
 const events = [
   {
     id: "event-1",
-    title: "CryptoCon LATAM 2024",
+    title: "ETH Latam Summit 2024",
     date: "December 15-17, 2024",
     location: "Online & Buenos Aires",
-    description: "The largest hybrid crypto conference in Latin America. Join us for groundbreaking keynotes, deep-dive panel discussions, and exclusive networking opportunities with industry pioneers.",
+    description: "As proud sponsors, we invite you to the premier Ethereum conference in Latin America. Expect groundbreaking keynotes on Layer 2 scaling, deep-dive panels on MEV, and exclusive networking with industry pioneers.",
   },
   {
     id: "event-2",
-    title: "DeFi Unlocked: A Beginner's Workshop",
+    title: "Smart Contract Security Masterclass",
     date: "November 28, 2024",
     location: "Live Webinar",
-    description: "A free, interactive workshop designed to introduce you to the world of Decentralized Finance. Learn about lending, borrowing, yield farming, and how to get started safely.",
+    description: "A free, advanced workshop for developers. Learn to identify common vulnerabilities, master secure coding patterns, and understand formal verification techniques to protect your dApps.",
   },
   {
     id: "event-3",
-    title: "Mexico City Blockchain Meetup",
+    title: "Crypto Regulation Roundtable: Peru",
     date: "First Tuesday of Every Month",
-    location: "CDMX Tech Hub",
-    description: "Connect with local developers, entrepreneurs, and enthusiasts. Discuss the latest trends, share projects, and grow the blockchain community in Mexico City.",
+    location: "Lima Tech Hub",
+    description: "Join legal experts, entrepreneurs, and policymakers to discuss the evolving regulatory landscape in Peru. A vital forum for ensuring compliance and fostering sustainable growth.",
   },
 ];
 
@@ -32,10 +32,10 @@ export default function Events() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Community & Events</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Connect, Learn, and Grow
+            Engage with the Ecosystem
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Stay at the forefront of the crypto revolution. Join our events to connect with the community, learn from leading experts, and discover new opportunities.
+            The future of finance is collaborative. Join our curated events to learn from leading experts, debate critical topics, and connect with the vibrant community building Web3 in Latin America.
           </p>
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-12">
@@ -50,7 +50,7 @@ export default function Events() {
                   <p className="text-muted-foreground text-sm mb-4">{event.description}</p>
                 </CardContent>
                 <div className="p-6 pt-0">
-                   <Button variant="outline" className="w-full">Register Now</Button>
+                   <Button variant="outline" className="w-full">Reserve Your Spot</Button>
                 </div>
               </Card>
             );

@@ -10,28 +10,28 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 const testimonials = [
   {
-    name: "Carlos R.",
-    role: "Software Developer, Mexico",
-    text: "CryptoVerse made my first crypto investment an absolute breeze. The platform is so intuitive. What used to feel intimidating now feels accessible and straightforward. Highly recommended!",
-    avatar: "CR",
+    name: "Gabriela R.",
+    role: "E-commerce Entrepreneur, Mexico",
+    text: "CryptoVerse transformed how I do business. Receiving international payments used to be a headache of high fees and long waits. Now, it's instant and incredibly low-cost. It's a fundamental tool for my growth.",
+    avatar: "GR",
   },
   {
-    name: "Sofia L.",
-    role: "Freelance Designer, Argentina",
-    text: "The cross-border transfer feature is a game-changer for me. I receive payments from international clients, and CryptoVerse gives me a fast, low-cost way to manage my earnings. The integration with Buenbit is seamless.",
-    avatar: "SL",
+    name: "Lucas M.",
+    role: "Financial Analyst, Argentina",
+    text: "The stability of earning yield on digital dollars has been a shield against local currency devaluation. CryptoVerse's platform is clean, the rates are competitive, and I feel my capital is finally working for me, securely.",
+    avatar: "LM",
   },
   {
-    name: "Mateo G.",
-    role: "Day Trader, Peru",
-    text: "As an active trader, I need a platform that's fast, reliable, and has deep liquidity. CryptoVerse delivers on all fronts. The advanced charting tools and low latency execution give me the edge I need.",
-    avatar: "MG",
+    name: "Thiago A.",
+    role: "Software Developer, Peru",
+    text: "As a developer, I appreciate a well-built product. The API is robust, well-documented, and was a breeze to integrate for my trading bot. The platform's reliability is top-notch, even during peak volatility.",
+    avatar: "TA",
   },
   {
-    name: "Isabella P.",
-    role: "Small Business Owner, Mexico",
-    text: "Using stablecoins on CryptoVerse has simplified my business's finances. Managing payments and holding value without worrying about local currency fluctuations has been incredibly valuable.",
-    avatar: "IP",
+    name: "Valentina C.",
+    role: "University Student, Argentina",
+    text: "Getting started in crypto felt overwhelming, but CryptoVerse's educational resources and intuitive app made it simple. I made my first investment with confidence and now I'm building for my future.",
+    avatar: "VC",
   }
 ];
 
@@ -41,13 +41,13 @@ export default function Testimonials() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">
-            Testimonials
+            Community Voices
           </div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            From the CryptoVerse Community
+            Trusted by Users Across Latin America
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Hear from real people in Latin America who use CryptoVerse to navigate the world of digital assets and build their financial future.
+            Discover how individuals and businesses across the region are leveraging CryptoVerse to achieve financial freedom, hedge against uncertainty, and build a digital-first future.
           </p>
         </div>
 

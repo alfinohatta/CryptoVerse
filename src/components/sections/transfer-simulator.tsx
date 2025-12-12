@@ -21,7 +21,7 @@ const formSchema = z.object({
   destinationCountry: z.string().min(2, "Required"),
   sourceCurrency: z.string().min(3, "Required").max(4),
   destinationCurrency: z.string().min(3, "Required").max(4),
-  transferAmount: z.coerce.number().positive("Must be positive"),
+  transferAmount: z.coerce.number().positive("Must be a positive number"),
 });
 
 type FormData = z.infer<typeof formSchema>;
@@ -39,7 +39,8 @@ export default function TransferSimulator() {
   });
 
   async function onSubmit(values: FormData) {
-    alert("This feature is currently not available.");
+    // This is a placeholder. A real implementation would call an API.
+    alert("This feature is for demonstration purposes only.");
   }
 
   return (
@@ -47,21 +48,21 @@ export default function TransferSimulator() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">
-            Simulator
+            Cross-Border Payments
           </div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Cross-Border Transfer Simulator
+            Simulate Your Global Transfers
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Use our tool to get an estimate for your international
-            transfers, including fees and conversion rates.
+            Experience the future of remittances. Use our real-time simulator to see how our crypto-powered rails can deliver faster, cheaper, and more transparent cross-border payments compared to traditional systems. See the cost-saving benefits and speed of our network for yourself.
           </p>
         </div>
 
         <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-1">
           <Card>
             <CardHeader>
-              <CardTitle>Enter Transfer Details</CardTitle>
+              <CardTitle>Estimate Your Transfer</CardTitle>
+              <CardDescription>Enter your transfer details to get a real-time cost and speed estimate. No commitment required.</CardDescription>
             </CardHeader>
             <CardContent>
               <Form {...form}>
@@ -101,7 +102,7 @@ export default function TransferSimulator() {
                       name="sourceCurrency"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>From Currency</FormLabel>
+                          <FormLabel>You Send</FormLabel>
                           <FormControl>
                             <Input placeholder="e.g., ARS" {...field} />
                           </FormControl>
@@ -114,7 +115,7 @@ export default function TransferSimulator() {
                       name="destinationCurrency"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>To Currency</FormLabel>
+                          <FormLabel>Recipient Gets</FormLabel>
                           <FormControl>
                             <Input placeholder="e.g., MXN" {...field} />
                           </FormControl>
@@ -128,9 +129,9 @@ export default function TransferSimulator() {
                     name="transferAmount"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Amount</FormLabel>
+                        <FormLabel>Amount to Send</FormLabel>
                         <FormControl>
-                          <Input type="number" placeholder="e.g., 1000" {...field} />
+                          <Input type="number" placeholder="100000" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>

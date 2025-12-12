@@ -4,51 +4,51 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 
 const plans = [
   {
-    name: "Starter",
+    name: "Explorer",
     price: "$0",
     period: "/month",
-    description: "Perfect for individuals beginning their crypto journey.",
+    description: "For newcomers starting their journey into digital assets.",
     features: [
       { text: "Up to $1,000 in monthly trades", included: true },
-      { text: "Basic portfolio tracking", included: true },
-      { text: "Access to 20+ core tokens", included: true },
+      { text: "Secure multi-coin wallet", included: true },
+      { text: "Access to 20+ cryptocurrencies", included: true },
       { text: "Community forum support", included: true },
-      { text: "AI-powered trade insights", included: false },
-      { text: "Priority email support", included: false },
+      { text: "Advanced charting tools", included: false },
+      { text: "Priority support queue", included: false },
     ],
-    cta: "Start for Free",
+    cta: "Start Exploring",
     isPopular: false,
   },
   {
-    name: "Pro Trader",
+    name: "Trader Pro",
     price: "$29",
     period: "/month",
-    description: "For active traders and serious crypto enthusiasts.",
+    description: "For active traders demanding performance and advanced tools.",
     features: [
-      { text: "Unlimited monthly trades", included: true },
-      { text: "Advanced portfolio analytics", included: true },
-      { text: "Access to all 50+ tokens, including early access", included: true },
+      { text: "Unlimited trading volume", included: true },
+      { text: "Advanced portfolio analytics & reporting", included: true },
+      { text: "Full access to all 50+ digital assets", included: true },
       { text: "Priority email & chat support", included: true },
-      { text: "AI-powered trade insights", included: true },
-      { text: "Lower trading fees", included: true },
+      { text: "Reduced trading fees (0.1% maker / 0.2% taker)", included: true },
+      { text: "API access for trading bots", included: true },
     ],
-    cta: "Go Pro",
+    cta: "Upgrade to Pro",
     isPopular: true,
   },
   {
-    name: "Institutional",
+    name: "Institutional Prime",
     price: "Custom",
     period: "",
-    description: "For businesses, funds, and high-net-worth individuals.",
+    description: "Tailored solutions for funds, family offices, and businesses.",
     features: [
-      { text: "Dedicated account manager & 24/7 support", included: true },
-      { text: "Full API access for integrations", included: true },
-      { text: "OTC (Over-the-Counter) trading desk", included: true },
-      { text: "Custom security and compliance solutions", included: true },
-      { text: "Bespoke analytics and reporting", included: true },
-      { text: "Deep liquidity pools", included: true },
+      { text: "Dedicated account manager & 24/7 support line", included: true },
+      { text: "High-throughput API & FIX connectivity", included: true },
+      { text: "OTC (Over-the-Counter) execution desk", included: true },
+      { text: "Bespoke custody and sub-account solutions", included: true },
+      { text: "Custom compliance and audit reporting", included: true },
+      { text: "Deep liquidity and block trading", included: true },
     ],
-    cta: "Contact Sales",
+    cta: "Contact Institutional Sales",
     isPopular: false,
   },
 ];
@@ -60,10 +60,10 @@ export default function Pricing() {
         <div className="flex flex-col items-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Pricing Plans</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Transparent Pricing for Every Investor
+            A Plan for Every Ambition
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Find the perfect plan to match your trading style and goals. Simple, transparent pricing for everyone from beginners to institutions. No hidden fees.
+            Choose the plan that aligns with your financial goals. We offer straightforward, transparent pricing with no hidden fees, designed for everyone from the casual investor to the institutional powerhouse.
           </p>
         </div>
         <div className="mx-auto mt-12 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start">

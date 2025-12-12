@@ -5,20 +5,20 @@ import Link from "next/link";
 const services = [
   {
     icon: <Bitcoin className="w-8 h-8 text-primary" />,
-    title: "Cryptocurrency Trading",
-    description: "Instantly buy and sell dozens of cryptocurrencies and stablecoins with competitive, transparent rates and a user-friendly interface designed for speed and reliability.",
+    title: "Spot & Margin Trading",
+    description: "Access deep liquidity and trade dozens of digital assets with our high-performance matching engine, offering both spot and margin trading with competitive, transparent fees.",
     link: "#",
   },
   {
     icon: <Wallet className="w-8 h-8 text-primary" />,
-    title: "Secure Digital Wallets",
-    description: "Safely store your digital assets in our multi-currency digital wallets, protected by top-tier security measures including multi-factor authentication and cold storage.",
+    title: "Institutional-Grade Custody",
+    description: "Secure your assets with our audited, multi-signature, and geographically distributed cold storage solutions, providing you with peace of mind and unparalleled protection.",
     link: "#",
   },
   {
     icon: <Activity className="w-8 h-8 text-primary" />,
-    title: "Passive Yield Earning",
-    description: "Put your assets to work. Earn competitive, passive yields on your digital dollars and other select stablecoins without the complexity of traditional DeFi protocols.",
+    title: "Automated Yield Farming",
+    description: "Maximize your returns without the complexity. Our platform automatically deploys your assets into audited, high-yield DeFi protocols to generate passive income for you.",
     link: "#",
   },
 ];
@@ -29,9 +29,9 @@ export default function Services() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Our Services</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">A Complete Suite of Crypto Solutions</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">A Comprehensive Digital Asset Platform</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            We provide a comprehensive set of tools and services to help you navigate the world of digital assets, from your first trade to advanced investment strategies.
+            From your first trade to sophisticated institutional strategies, we provide a complete suite of services engineered for performance, security, and ease of use.
           </p>
         </div>
         <div className="mx-auto grid max-w-5xl items-stretch gap-8 sm:grid-cols-2 md:gap-12 lg:grid-cols-3 lg:max-w-none mt-12">

@@ -7,28 +7,28 @@ import {
 
 const faqs = [
   {
-    question: "What is CryptoVerse?",
-    answer: "CryptoVerse is a comprehensive cryptocurrency investment platform designed for Latin America. We provide an intuitive interface, powerful trading tools, and secure wallets to help you buy, sell, and manage your digital assets with confidence.",
+    question: "What makes CryptoVerse different from other exchanges?",
+    answer: "CryptoVerse is built specifically for the Latin American market. This means we focus on local payment integrations, provide dedicated Spanish-language support, and design products that solve the unique financial challenges of the region, such as navigating inflation and simplifying cross-border commerce.",
   },
   {
-    question: "How does CryptoVerse ensure the security of my investments?",
-    answer: "Security is our absolute top priority. We employ a multi-layered security strategy that includes holding the vast majority of assets in geographically distributed cold storage, mandatory multi-factor authentication (MFA) for all accounts, and regular, intensive security audits conducted by third-party experts.",
+    question: "How does CryptoVerse safeguard my digital assets?",
+    answer: "Our security architecture is uncompromising. We utilize a 'defense-in-depth' strategy, combining institutional-grade cold storage with multi-party computation (MPC) for operational wallets. All accounts require multi-factor authentication (MFA), and our systems undergo continuous penetration testing and third-party audits.",
   },
   {
-    question: "What countries do you currently operate in?",
-    answer: "Through our partnership with Buenbit, CryptoVerse is currently available to users in Argentina, Peru, and Mexico. Our team is actively working on regulatory compliance and partnerships to expand our services to more countries throughout Latin America.",
+    question: "Which countries do you currently support?",
+    answer: "Through our strategic partnership with Buenbit, CryptoVerse is fully operational for users in Argentina, Peru, and Mexico. We are actively navigating the regulatory landscape to expand our services to more countries throughout Latin America in the near future.",
   },
   {
-    question: "What are the trading fees on CryptoVerse?",
-    answer: "We believe in transparent and competitive pricing. Our fee structure is based on your 30-day trading volume, with lower fees for higher-volume traders. All fees are clearly displayed before you confirm a transaction. You can find a detailed breakdown on our Pricing page.",
+    question: "Can you explain your fee structure?",
+    answer: "We are committed to full transparency. Our trading fees are based on a competitive maker-taker model that rewards liquidity providers. Fees decrease as your 30-day trading volume increases. All withdrawal and network fees are clearly displayed before you confirm any transaction. A detailed schedule is on our Pricing page.",
   },
   {
-    question: "Can I earn interest on my crypto?",
-    answer: "Yes! Our 'Yield Earning' service allows you to earn competitive returns on certain assets, particularly stablecoins like digital dollars. It's a great way to put your idle assets to work for you. Visit the 'Services' section to learn more.",
+    question: "How does the 'Yield Earning' feature work?",
+    answer: "Our Yield service allows you to earn passive returns on your stablecoins. We integrate with audited, blue-chip DeFi protocols (like Aave and Compound) to find the best risk-adjusted yields. We handle the complexities of smart contract interaction, so you can earn with a single click.",
   },
    {
-    question: "How does the Cross-Border Transfer Simulator work?",
-    answer: "Our simulator provides a real-time estimate for international transfers. It aggregates data from various liquidity providers to calculate the most efficient route and provide a close approximation of conversion rates and fees. Please note this is an estimation tool, and final rates may vary slightly based on market volatility at the time of execution.",
+    question: "Is the Cross-Border Transfer Simulator's quote guaranteed?",
+    answer: "The simulator provides a highly accurate, real-time estimate for your international transfers. It aggregates rates from multiple liquidity sources to find the most efficient path. While it's not a guaranteed quote due to potential market volatility, it provides a very close approximation of the final rate you'll receive at the time of execution.",
   },
 ];
 
@@ -39,10 +39,10 @@ export default function Faq() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">FAQ</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Your Questions, Answered
+            Frequently Asked Questions
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            We've compiled answers to the most common questions from our community. If you don't find what you're looking for, please don't hesitate to get in touch.
+            Clarity and transparency are core to our mission. Here are detailed answers to the most common questions from our community. If your question isn't here, our support team is ready to help.
           </p>
         </div>
         <div className="mx-auto mt-12 max-w-3xl">
