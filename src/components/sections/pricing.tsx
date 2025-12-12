@@ -56,7 +56,6 @@ const plans = [
 export default function Pricing() {
   return (
     <section id="pricing" className="bg-background relative py-24 md:py-32">
-        <div className="absolute inset-0 h-full w-full bg-gradient-to-br from-primary/10 to-transparent" />
       <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">Pricing Plans</div>
@@ -69,7 +68,7 @@ export default function Pricing() {
         </div>
         <div className="mx-auto mt-16 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start">
           {plans.map((plan) => (
-            <Card key={plan.name} className={`flex flex-col transition-all duration-300 border-border/20 ${plan.isPopular ? 'border-primary shadow-2xl shadow-primary/20 -translate-y-4 bg-card' : 'bg-card/50 backdrop-blur-sm hover:shadow-xl hover:bg-card/70'}`}>
+            <Card key={plan.name} className={`flex flex-col transition-all duration-300 border ${plan.isPopular ? 'border-primary shadow-2xl shadow-primary/20 -translate-y-4 bg-card' : 'bg-card/50 backdrop-blur-sm hover:shadow-xl hover:bg-card/70'}`}>
               {plan.isPopular && <div className="bg-primary text-primary-foreground text-center py-1.5 text-sm font-semibold rounded-t-lg">Most Popular</div>}
               <CardHeader className="pt-8">
                 <CardTitle className="text-3xl font-bold">{plan.name}</CardTitle>

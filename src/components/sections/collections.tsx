@@ -20,8 +20,6 @@ const tokens = [
 export default function Collections() {
   return (
     <section id="collections" className="bg-background relative py-24 md:py-32">
-       <div className="absolute -top-1/4 left-0 w-full h-full bg-gradient-to-br from-accent/5 via-transparent to-transparent -rotate-45" />
-       <div className="absolute -bottom-1/4 right-0 w-full h-full bg-gradient-to-tl from-primary/5 via-transparent to-transparent rotate-45" />
       <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">

@@ -26,8 +26,7 @@ const services = [
 export default function Services() {
   return (
     <section id="services" className="relative py-24 md:py-32">
-       <div className="absolute inset-0 bg-grid-slate-900/[0.04] bg-[length:100px_100px] [mask-image:linear-gradient(to_bottom,white_10%,transparent_100%)] dark:bg-grid-slate-400/[0.05]" />
-      <div className="container relative px-4 md:px-6">
+       <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">
             Our Services
@@ -43,7 +42,7 @@ export default function Services() {
           {services.map((service) => (
             <Card 
               key={service.title} 
-              className="group transform-gpu transition-all duration-500 hover:-translate-y-2 border-transparent bg-card/80 backdrop-blur-sm shadow-[0_0_2px_#fff,inset_0_0_2px_#fff,0_0_5px_hsl(var(--primary)/0.8),0_0_15px_hsl(var(--primary)/0.8),0_0_30px_hsl(var(--primary)/0.8)] hover:shadow-[0_0_2px_#fff,inset_0_0_2px_#fff,0_0_10px_hsl(var(--primary)/1),0_0_30px_hsl(var(--primary)/1),0_0_60px_hsl(var(--primary)/1)]"
+              className="group transform-gpu transition-all duration-300 hover:-translate-y-2 border bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20"
             >
               <CardHeader className="gap-4 items-center text-center">
                 <div className="p-4 bg-primary/10 rounded-full w-min group-hover:bg-primary/20 transition-colors border shadow-inner">

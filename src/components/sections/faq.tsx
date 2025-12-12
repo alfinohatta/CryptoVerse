@@ -35,7 +35,6 @@ const faqs = [
 export default function Faq() {
   return (
     <section id="faq" className="bg-background relative py-24 md:py-32">
-      <div className="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-secondary/30 to-transparent" />
       <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">FAQ</div>

@@ -59,7 +59,7 @@ export default function TransferSimulator() {
         </div>
 
         <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-1">
-          <Card className="shadow-2xl shadow-primary/10 border-primary/20 bg-card/70 backdrop-blur-lg">
+          <Card className="shadow-xl shadow-primary/10 border-border/20 bg-card/70 backdrop-blur-lg">
             <CardHeader>
               <CardTitle>Transfer Cost Estimator</CardTitle>
               <CardDescription>Get a real-time quote for your international transfer. See the savings and speed of crypto-powered payments firsthand.</CardDescription>

@@ -16,7 +16,7 @@ export default function Contact() {
           </p>
         </div>
         <div className="mx-auto mt-16 max-w-xl">
-          <div className="rounded-xl border bg-card/50 backdrop-blur-lg p-8 shadow-2xl shadow-primary/10">
+          <div className="rounded-xl border bg-card/50 backdrop-blur-lg p-8 shadow-xl shadow-primary/10">
             <form className="grid gap-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <Input placeholder="Your Name" />

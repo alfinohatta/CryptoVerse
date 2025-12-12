@@ -2,8 +2,6 @@
 export default function About() {
   return (
     <section id="about" className="relative bg-background py-24 md:py-32 overflow-hidden">
-      <div className="absolute -bottom-1/4 -left-1/4 w-1/2 h-1/2 bg-gradient-to-tr from-primary/5 to-transparent rounded-full blur-3xl" />
-      <div className="absolute -top-1/4 -right-1/4 w-1/2 h-1/2 bg-gradient-to-bl from-accent/5 to-transparent rounded-full blur-3xl" />
       <div className="container relative px-4 md:px-6">
         <div className="grid gap-10 lg:grid-cols-1 lg:gap-16 items-center">
           <div className="space-y-6 text-center">

@@ -31,7 +31,6 @@ const events = [
 export default function Events() {
   return (
     <section id="events" className="bg-secondary/30 relative py-24 md:py-32">
-      <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
       <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">Community & Events</div>
