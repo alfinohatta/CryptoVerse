@@ -1,3 +1,118 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract 3D cryptographic art",
+      "imageUrl": "https://images.unsplash.com/photo-1601315488950-3b5047998b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHwzZCUyMGFic3RyYWN0fGVufDB8fHx8MTc2NTU0MTY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "3d abstract"
+    },
+    {
+      "id": "about-image",
+      "description": "Modern office with people collaborating",
+      "imageUrl": "https://images.unsplash.com/photo-1566140967404-b8b3932483f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NjU1MjA4MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "token-btc",
+      "description": "Bitcoin logo",
+      "imageUrl": "https://images.unsplash.com/photo-1656524111219-1c2d6c011ece?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaXRjb2luJTIwbG9nb3xlbnwwfHx8fDE3NjU0Nzc2NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bitcoin logo"
+    },
+    {
+      "id": "token-eth",
+      "description": "Ethereum logo",
+      "imageUrl": "https://images.unsplash.com/photo-1655804472974-67e35a039ec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxldGhlcmV1bSUyMGxvZ298ZW58MHx8fHwxNzY1NDY2ODU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ethereum logo"
+    },
+    {
+      "id": "token-sol",
+      "description": "Solana logo",
+      "imageUrl": "https://picsum.photos/seed/12/200/200",
+      "imageHint": "solana logo"
+    },
+    {
+      "id": "token-ada",
+      "description": "Cardano logo",
+      "imageUrl": "https://images.unsplash.com/photo-1667840579428-599d8e942363?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXJkYW5vJTIwbG9nb3xlbnwwfHx8fDE3NjU0Nzc2NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cardano logo"
+    },
+    {
+      "id": "token-usdt",
+      "description": "Tether logo",
+      "imageUrl": "https://images.unsplash.com/photo-1643481436451-30f6d77d75a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0ZXRoZXIlMjBsb2dvfGVufDB8fHx8MTc2NTQ3NzY2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tether logo"
+    },
+    {
+      "id": "token-doge",
+      "description": "Dogecoin logo",
+      "imageUrl": "https://images.unsplash.com/photo-1558109559-e01a66403a40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZG9nZWNvaW4lMjBsb2dvfGVufDB8fHx8MTc2NTQ3NzY2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dogecoin logo"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Portrait of a smiling person",
+      "imageUrl": "https://images.unsplash.com/photo-1607529378676-a20456ee2f6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc2NTQ3Njg1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Portrait of a person with glasses",
+      "imageUrl": "https://images.unsplash.com/photo-1549216580-914acc0bc287?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBnbGFzc2VzfGVufDB8fHx8MTc2NTQxNzAxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person glasses"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Portrait of a person looking thoughtful",
+      "imageUrl": "https://images.unsplash.com/photo-1446511437394-36cdff3ae1b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjB0aGlua2luZ3xlbnwwfHx8fDE3NjU0OTI0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person thinking"
+    },
+    {
+      "id": "partner-logo-1",
+      "description": "Abstract geometric logo for a tech company",
+      "imageUrl": "https://images.unsplash.com/photo-1662057168154-89300791ad6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NjU1MTI0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech logo"
+    },
+    {
+      "id": "partner-logo-2",
+      "description": "Minimalist logo with initials",
+      "imageUrl": "https://images.unsplash.com/photo-1645782068569-2d889782ee61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwbG9nb3xlbnwwfHx8fDE3NjU1MDQzNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist logo"
+    },
+    {
+      "id": "partner-logo-3",
+      "description": "Bold wordmark logo",
+      "imageUrl": "https://images.unsplash.com/photo-1628760584600-6c31148991e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b3JkbWFyayUyMGxvZ298ZW58MHx8fHwxNzY1NTI3Njc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wordmark logo"
+    },
+    {
+      "id": "partner-logo-4",
+      "description": "Nature-inspired logo",
+      "imageUrl": "https://images.unsplash.com/photo-1663124178703-d2d6a333e6c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmF0dXJlJTIwbG9nb3xlbnwwfHx8fDE3NjU0MzA3MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature logo"
+    },
+    {
+      "id": "partner-logo-5",
+      "description": "Futuristic orb logo",
+      "imageUrl": "https://images.unsplash.com/photo-1753026358746-2b4464073f9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZnV0dXJpc3RpYyUyMGxvZ298ZW58MHx8fHwxNzY1NDc4OTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic logo"
+    },
+    {
+      "id": "event-1",
+      "description": "Conference hall with a speaker on stage",
+      "imageUrl": "https://images.unsplash.com/photo-1582192730841-2a682d7375f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb25mZXJlbmNlJTIwc3RhZ2V8ZW58MHx8fHwxNzY1NDUwODk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conference stage"
+    },
+    {
+      "id": "event-2",
+      "description": "People networking at a tech meetup",
+      "imageUrl": "https://images.unsplash.com/photo-1672826980330-93ae1ac07b41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuZXR3b3JraW5nJTIwZXZlbnR8ZW58MHx8fHwxNzY1NTMzNTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "networking event"
+    },
+    {
+      "id": "careers-image",
+      "description": "Diverse group of professionals in a modern office",
+      "imageUrl": "https://images.unsplash.com/photo-1531482615713-2afd69097998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaXZlcnNlJTIwdGVhbXxlbnwwfHx8fDE3NjU1MjE3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diverse team"
+    }
+  ]
 }
