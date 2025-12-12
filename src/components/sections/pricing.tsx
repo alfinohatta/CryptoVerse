@@ -6,70 +6,79 @@ const plans = [
   {
     name: "Explorer",
     price: "$0",
-    period: "/month",
-    description: "For newcomers starting their journey into digital assets.",
+    period: "/bulan",
+    description: "Untuk pendatang baru yang memulai perjalanan mereka ke aset digital.",
     features: [
-      { text: "Up to $1,000 in monthly trades", included: true },
-      { text: "Secure multi-coin wallet", included: true },
-      { text: "Access to 20+ cryptocurrencies", included: true },
-      { text: "Community forum support", included: true },
-      { text: "Advanced charting tools", included: false },
-      { text: "Priority support queue", included: false },
+      { text: "Perdagangan bulanan hingga $1.000", included: true },
+      { text: "Dompet multi-koin yang aman", included: true },
+      { text: "Akses ke 20+ mata uang kripto", included: true },
+      { text: "Dukungan forum komunitas", included: true },
+      { text: "Alat charting canggih", included: false },
+      { text: "Antrian dukungan prioritas", included: false },
     ],
-    cta: "Start Exploring",
+    cta: "Mulai Menjelajah",
     isPopular: false,
   },
   {
     name: "Trader Pro",
     price: "$29",
-    period: "/month",
-    description: "For active traders demanding performance and advanced tools.",
+    period: "/bulan",
+    description: "Untuk pedagang aktif yang menuntut kinerja dan alat canggih.",
     features: [
-      { text: "Unlimited trading volume", included: true },
-      { text: "Advanced portfolio analytics & reporting", included: true },
-      { text: "Full access to all 50+ digital assets", included: true },
-      { text: "Priority email & chat support", included: true },
-      { text: "Reduced trading fees (0.1% maker / 0.2% taker)", included: true },
-      { text: "API access for trading bots", included: true },
+      { text: "Volume perdagangan tak terbatas", included: true },
+      { text: "Analitik & pelaporan portofolio canggih", included: true },
+      { text: "Akses penuh ke semua 50+ aset digital", included: true },
+      { text: "Dukungan email & obrolan prioritas", included: true },
+      { text: "Biaya perdagangan yang lebih rendah (0.1% pembuat / 0.2% pengambil)", included: true },
+      { text: "Akses API untuk bot perdagangan", included: true },
     ],
-    cta: "Upgrade to Pro",
+    cta: "Tingkatkan ke Pro",
     isPopular: true,
   },
   {
     name: "Institutional Prime",
-    price: "Custom",
+    price: "Kustom",
     period: "",
-    description: "Tailored solutions for funds, family offices, and businesses.",
+    description: "Solusi yang disesuaikan untuk dana, kantor keluarga, dan bisnis.",
     features: [
-      { text: "Dedicated account manager & 24/7 support line", included: true },
-      { text: "High-throughput API & FIX connectivity", included: true },
-      { text: "OTC (Over-the-Counter) execution desk", included: true },
-      { text: "Bespoke custody and sub-account solutions", included: true },
-      { text: "Custom compliance and audit reporting", included: true },
-      { text: "Deep liquidity and block trading", included: true },
+      { text: "Manajer akun khusus & jalur dukungan 24/7", included: true },
+      { text: "API throughput tinggi & konektivitas FIX", included: true },
+      { text: "Meja eksekusi OTC (Over-the-Counter)", included: true },
+      { text: "Solusi penyimpanan dan sub-akun yang dipesan lebih dahulu", included: true },
+      { text: "Pelaporan kepatuhan dan audit khusus", included: true },
+      { text: "Likuiditas dalam dan perdagangan blok", included: true },
     ],
-    cta: "Contact Institutional Sales",
+    cta: "Hubungi Penjualan Institusional",
     isPopular: false,
   },
 ];
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="bg-background relative py-24 md:py-32">
+    <section id="pricing" className="bg-secondary/30 relative py-24 md:py-32 overflow-hidden">
+       <div 
+        className="absolute inset-0 opacity-10"
+        style={{
+          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(var(--primary), 0.2), transparent 70%)',
+          filter: 'blur(150px) saturate(1.5)',
+          transform: 'perspective(1000px) scale(1.5)',
+        }}
+      />
       <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">Pricing Plans</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-foreground to-foreground/60">
-            A Plan for Every Ambition
+          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-lg backdrop-blur-sm">Paket Harga</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-foreground to-foreground/60" style={{ textShadow: '0 2px 20px hsla(var(--primary), 0.1)' }}>
+            Sebuah Rencana untuk Setiap Ambisi
           </h2>
-          <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Choose the plan that aligns with your financial goals. We offer straightforward, transparent pricing with no hidden fees, designed for everyone from the casual investor to the institutional powerhouse.
+          <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed [text-wrap:balance]">
+            Pilih rencana yang selaras dengan tujuan keuangan Anda. Kami menawarkan harga yang lugas dan transparan tanpa biaya tersembunyi, yang dirancang untuk semua orang mulai dari investor biasa hingga pembangkit tenaga listrik institusional.
           </p>
         </div>
-        <div className="mx-auto mt-16 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start">
+        <div className="mx-auto mt-16 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start [perspective:1500px]">
           {plans.map((plan) => (
-            <Card key={plan.name} className={`flex flex-col transition-all duration-300 border ${plan.isPopular ? 'border-primary shadow-2xl shadow-primary/20 -translate-y-4 bg-card' : 'bg-card/50 backdrop-blur-sm hover:shadow-xl hover:bg-card/70'}`}>
-              {plan.isPopular && <div className="bg-primary text-primary-foreground text-center py-1.5 text-sm font-semibold rounded-t-lg">Most Popular</div>}
+            <Card key={plan.name} className={`flex flex-col transition-all duration-300 border ${plan.isPopular ? 'border-primary shadow-2xl shadow-primary/30 -translate-y-4 bg-card' : 'bg-card/50 backdrop-blur-lg hover:shadow-xl hover:bg-card/70'}`} style={{ transformStyle: 'preserve-3d', transform: plan.isPopular ? 'rotateY(0deg)' : 'rotateY(-5deg) rotateX(2deg)' }}>
+               <div className="transform-gpu transition-transform duration-500 hover:scale-[1.03]">
+              {plan.isPopular && <div className="bg-primary text-primary-foreground text-center py-1.5 text-sm font-semibold rounded-t-lg">Paling Populer</div>}
               <CardHeader className="pt-8">
                 <CardTitle className="text-3xl font-bold">{plan.name}</CardTitle>
                 <CardDescription>{plan.description}</CardDescription>
@@ -91,6 +100,7 @@ export default function Pricing() {
               <CardFooter className="mt-4">
                 <Button className="w-full" size="lg" variant={plan.isPopular ? "default" : "outline"}>{plan.cta}</Button>
               </CardFooter>
+              </div>
             </Card>
           ))}
         </div>

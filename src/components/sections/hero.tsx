@@ -3,32 +3,36 @@ import { Button } from "@/components/ui/button";
 export default function Hero() {
   return (
     <section id="home" className="relative w-full h-screen min-h-[700px] flex items-center justify-center text-center text-white overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-800 to-black" />
+      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-800 to-black backdrop-blur-sm" />
       <div 
-        className="absolute inset-0 bg-transparent"
+        className="absolute inset-0"
         style={{
-          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(var(--primary), 0.1), transparent 70%)',
+          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(var(--primary), 0.15), transparent 60%), radial-gradient(circle at 20% 80%, hsla(var(--accent), 0.1), transparent 50%), radial-gradient(circle at 80% 30%, hsla(var(--primary), 0.1), transparent 50%)',
+          filter: 'blur(30px) saturate(1.5)',
+          transform: 'perspective(1000px) rotateX(20deg) scale(1.5)',
+          opacity: 0.5,
         }}
       />
 
       <div className="relative z-10 container px-4 md:px-6">
         <div className="flex flex-col items-center space-y-8">
           <div 
-            className="text-transparent bg-clip-text bg-gradient-to-r from-gray-200 to-white"
+            className="text-transparent bg-clip-text bg-gradient-to-r from-gray-100 to-white/80"
+            style={{ textShadow: '0 0 15px hsla(var(--primary), 0.3), 0 0 30px hsla(var(--accent), 0.2)' }}
           >
             <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl !leading-[1.15]">
-              Your Gateway to the Digital Economy
+              Gerbang Anda Menuju Ekonomi Digital
             </h1>
           </div>
-          <p className="max-w-[700px] text-lg md:text-xl text-neutral-200">
-            CryptoVerse is the premier platform for Latin America to securely buy, sell, and manage digital assets. We empower you to navigate the future of finance with confidence and ease.
+          <p className="max-w-[700px] text-lg md:text-xl text-neutral-300 [text-wrap:balance]">
+            CryptoVerse adalah platform utama bagi Amerika Latin untuk membeli, menjual, dan mengelola aset digital secara aman. Kami memberdayakan Anda untuk menavigasi masa depan keuangan dengan percaya diri dan mudah.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-xl transition-all duration-300">
-              Create Your Account
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-[0_0_20px_hsla(var(--primary),0.5)] hover:shadow-[0_0_30px_hsla(var(--primary),0.7)] transition-all duration-300 transform hover:scale-105">
+              Buat Akun Anda
             </Button>
-            <Button size="lg" variant="secondary" className="shadow-lg hover:shadow-xl transition-shadow">
-              Discover Our Services
+            <Button size="lg" variant="secondary" className="shadow-lg hover:shadow-xl transition-shadow transform hover:scale-105">
+              Temukan Layanan Kami
             </Button>
           </div>
         </div>
