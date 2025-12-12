@@ -6,51 +6,52 @@ import {
 } from "@/components/ui/accordion";
 
 const faqs = [
-  {
-    question: "What is Multi-Party Computation (MPC) and why is it important?",
-    answer: "MPC is a cryptographic technology that allows multiple parties to jointly compute a function over their inputs while keeping those inputs private. We use it to secure your assets by replacing a single private key with distributed key shares, eliminating single points of failure and dramatically enhancing security.",
+    {
+    question: "What makes CryptoVerse different from other exchanges?",
+    answer: "CryptoVerse is built specifically for the Latin American market. This means we focus on local payment integrations, provide dedicated Spanish-language support, and design products that solve the unique financial challenges of the region, such as navigating inflation and simplifying cross-border commerce.",
   },
   {
-    question: "Are my assets insured?",
-    answer: "Yes. In addition to our robust security protocols, we maintain a comprehensive insurance policy with leading underwriters in the digital asset space. This policy covers assets held in our custody system against theft and loss.",
+    question: "How does CryptoVerse safeguard my digital assets?",
+    answer: "Our security architecture is uncompromising. We utilize a 'defense-in-depth' strategy, combining institutional-grade cold storage with multi-party computation (MPC) for operational wallets. All accounts require multi-factor authentication (MFA), and our systems undergo continuous penetration testing and third-party audits.",
   },
   {
-    question: "Can I use CryptoVerse for my business?",
-    answer: "Absolutely. Our 'Institutional Prime' tier is designed specifically for businesses, funds, and family offices. We offer services like high-throughput API access, dedicated account management, and OTC execution to meet the demands of enterprise clients.",
+    question: "Which countries do you currently support?",
+    answer: "Through our strategic partnership with Buenbit, CryptoVerse is fully operational for users in Argentina, Peru, and Mexico. We are actively navigating the regulatory landscape to expand our services to more countries throughout Latin America in the near future.",
   },
   {
-    question: "How do you select assets for listing?",
-    answer: "Our Digital Asset Group follows a strict, multi-stage review process. We assess projects based on their technology, security audits, team, tokenomics, liquidity, and regulatory compliance. Only projects that meet our high standards are considered for listing.",
-  },
-  {
-    question: "What are 'maker' and 'taker' fees?",
-    answer: "A 'maker' is a trader who provides liquidity by placing an order that doesn't immediately fill (e.g., a limit order). A 'taker' is a trader who removes liquidity by placing an order that fills immediately (e.g., a market order). Our fee structure rewards makers with lower fees for adding liquidity to our order books.",
+    question: "Can you explain your fee structure?",
+    answer: "We are committed to full transparency. Our trading fees are based on a competitive maker-taker model that rewards liquidity providers. Fees decrease as your 30-day trading volume increases. All withdrawal and network fees are clearly displayed before you confirm any transaction. A detailed schedule is on our Pricing page.",
   },
    {
-    question: "How can you offer lower fees for cross-border transfers?",
-    answer: "By using cryptocurrencies as the settlement layer, we bypass the slow and expensive network of correspondent banks that traditional systems rely on. This disintermediation allows us to offer faster, cheaper, and more transparent international payments.",
+    question: "How does the 'Yield Earning' feature work?",
+    answer: "Our Yield service allows you to earn passive returns on your stablecoins. We integrate with audited, blue-chip DeFi protocols (like Aave and Compound) to find the best risk-adjusted yields. We handle the complexities of smart contract interaction, so you can earn with a single click.",
+  },
+   {
+    question: "Is the Cross-Border Transfer Simulator's quote guaranteed?",
+    answer: "The simulator provides a highly accurate, real-time estimate for your international transfers. It aggregates rates from multiple liquidity sources to find the most efficient path. While it's not a guaranteed quote due to potential market volatility, it provides a very close approximation of the final rate you'll receive at the time of execution.",
   },
 ];
 
 export default function Faq() {
   return (
-    <section id="faq" className="bg-secondary/50">
-      <div className="container px-4 md:px-6">
+    <section id="faq" className="bg-background relative py-24 md:py-32">
+      <div className="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-secondary/30 to-transparent" />
+      <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Common Questions</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Answering Your Key Questions
+          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">FAQ</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-foreground to-foreground/60">
+            Frequently Asked Questions
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            We believe in complete transparency. Below are answers to some of the most common questions about our technology, security, and services. If you don't see your question here, our support team is always available.
+            Clarity and transparency are core to our mission. Here are detailed answers to the most common questions from our community. If your question isn't here, our support team is ready to help.
           </p>
         </div>
-        <div className="mx-auto mt-12 max-w-3xl">
-          <Accordion type="single" collapsible className="w-full">
+        <div className="mx-auto mt-16 max-w-3xl">
+          <Accordion type="single" collapsible className="w-full rounded-lg border bg-card/50 p-4 backdrop-blur-md shadow-lg">
             {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`}>
-                <AccordionTrigger className="text-left">{faq.question}</AccordionTrigger>
-                <AccordionContent className="text-muted-foreground">
+              <AccordionItem key={index} value={`item-${index}`} className={index === faqs.length - 1 ? "border-b-0" : ""}>
+                <AccordionTrigger className="text-left hover:no-underline text-base font-semibold">{faq.question}</AccordionTrigger>
+                <AccordionContent className="text-muted-foreground pt-2">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

@@ -30,21 +30,22 @@ const events = [
 
 export default function Events() {
   return (
-    <section id="events">
-      <div className="container px-4 md:px-6">
+    <section id="events" className="bg-secondary/30 relative py-24 md:py-32">
+      <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+      <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Community & Events</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">Community & Events</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-foreground to-foreground/60">
             Engage with the Ecosystem
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
             The future of finance is collaborative. Join our curated events to learn from leading experts, debate critical topics, and connect with the vibrant community building Web3 in Latin America.
           </p>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-12">
+        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-16">
           {events.map((event) => {
             return (
-              <Card key={event.id} className="group flex flex-col transform-gpu transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border bg-card/50 backdrop-blur-sm">
+              <Card key={event.id} className="group flex flex-col transform-gpu transition-all duration-300 hover:-translate-y-2 border bg-card/50 backdrop-blur-sm shadow-xl hover:shadow-primary/20">
                 <CardHeader className="flex-grow">
                   <CardTitle>{event.title}</CardTitle>
                   <CardDescription>{event.date} • {event.location}</CardDescription>

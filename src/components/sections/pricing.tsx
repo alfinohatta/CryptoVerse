@@ -55,23 +55,24 @@ const plans = [
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="bg-secondary/50">
-      <div className="container px-4 md:px-6">
+    <section id="pricing" className="bg-background relative py-24 md:py-32">
+        <div className="absolute inset-0 h-full w-full bg-gradient-to-br from-primary/10 to-transparent" />
+      <div className="container relative px-4 md:px-6">
         <div className="flex flex-col items-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Pricing Plans</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">Pricing Plans</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-foreground to-foreground/60">
             A Plan for Every Ambition
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
             Choose the plan that aligns with your financial goals. We offer straightforward, transparent pricing with no hidden fees, designed for everyone from the casual investor to the institutional powerhouse.
           </p>
         </div>
-        <div className="mx-auto mt-12 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start">
+        <div className="mx-auto mt-16 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start">
           {plans.map((plan) => (
-            <Card key={plan.name} className={`flex flex-col transition-all duration-300 ${plan.isPopular ? 'border-primary shadow-2xl shadow-primary/20 -translate-y-4' : 'border-border/20 hover:shadow-xl'}`}>
+            <Card key={plan.name} className={`flex flex-col transition-all duration-300 border-border/20 ${plan.isPopular ? 'border-primary shadow-2xl shadow-primary/20 -translate-y-4 bg-card' : 'bg-card/50 backdrop-blur-sm hover:shadow-xl hover:bg-card/70'}`}>
               {plan.isPopular && <div className="bg-primary text-primary-foreground text-center py-1.5 text-sm font-semibold rounded-t-lg">Most Popular</div>}
-              <CardHeader>
-                <CardTitle className="text-3xl">{plan.name}</CardTitle>
+              <CardHeader className="pt-8">
+                <CardTitle className="text-3xl font-bold">{plan.name}</CardTitle>
                 <CardDescription>{plan.description}</CardDescription>
                 <div>
                   <span className="text-4xl font-bold">{plan.price}</span>

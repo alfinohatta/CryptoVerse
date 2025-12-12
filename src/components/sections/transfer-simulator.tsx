@@ -44,13 +44,13 @@ export default function TransferSimulator() {
   }
 
   return (
-    <section id="transfer-simulator">
+    <section id="transfer-simulator" className="py-24 md:py-32 bg-secondary/50">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">
+          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm border shadow-sm">
             Frictionless Global Payments
           </div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-foreground to-foreground/60">
             The Future of Cross-Border Commerce
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
@@ -59,7 +59,7 @@ export default function TransferSimulator() {
         </div>
 
         <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-1">
-          <Card>
+          <Card className="shadow-2xl shadow-primary/10 border-primary/20 bg-card/70 backdrop-blur-lg">
             <CardHeader>
               <CardTitle>Transfer Cost Estimator</CardTitle>
               <CardDescription>Get a real-time quote for your international transfer. See the savings and speed of crypto-powered payments firsthand.</CardDescription>
@@ -68,9 +68,9 @@ export default function TransferSimulator() {
               <Form {...form}>
                 <form
                   onSubmit={form.handleSubmit(onSubmit)}
-                  className="space-y-4"
+                  className="space-y-6"
                 >
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <FormField
                       control={form.control}
                       name="sourceCountry"
@@ -137,7 +137,7 @@ export default function TransferSimulator() {
                       </FormItem>
                     )}
                   />
-                  <Button type="submit" className="w-full">
+                  <Button type="submit" className="w-full" size="lg">
                     Calculate Transfer
                   </Button>
                 </form>
