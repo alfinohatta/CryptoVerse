@@ -5,16 +5,16 @@ export default function About() {
       <div className="container px-4 md:px-6">
         <div className="grid gap-10 lg:grid-cols-1 lg:gap-16 items-center">
           <div className="space-y-6 text-center">
-            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">About CryptoVerse</div>
+            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Our Mission</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-              Democratizing Digital Assets Across Latin America
+              Engineering Financial Sovereignty for Latin America
             </h2>
             <div className="max-w-[700px] mx-auto text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed space-y-4">
                <p>
-               Born from a vision to break down financial barriers, CryptoVerse is more than just a trading platform; we are a movement towards a more open and accessible financial future for Latin America. We believe that cryptocurrency is a powerful tool for economic empowerment, and our mission is to provide every individual and business with the resources they need to thrive in the digital economy.
+               CryptoVerse was founded on a single, powerful premise: the future of finance should be open, decentralized, and accessible to all. We are a team of engineers, security experts, and financial strategists dedicated to building the infrastructure that empowers Latin America. Our focus is not just on providing access to cryptocurrency, but on delivering a suite of tools that grants individuals and businesses true financial sovereignty.
             </p>
             <p>
-              In a strategic alliance with Buenbit, we are headquartered in the vibrant tech hub of Argentina and extend our trusted services to the dynamic markets of Peru and Mexico. We offer robust support for a diverse portfolio of digital assets, from established leaders like Bitcoin to cutting-edge stablecoins. Our platform is engineered for simplicity and power, offering a seamless experience for everything from your first crypto purchase to sophisticated investment strategies, secure asset management, and frictionless cross-border payments. We're not just building a platform; we're building a more inclusive financial ecosystem for the entire region.
+              In partnership with Buenbit, we leverage battle-tested technology and a deep understanding of the regional landscape to serve users in Argentina, Peru, and Mexico. From our high-frequency trading engine to our institutional-grade custody solutions, every component of our platform is designed for maximum security, performance, and reliability. We are not just participants in the digital economy; we are architects of its future in the region, committed to building a more resilient and equitable financial system.
             </p>
             </div>
           </div>

@@ -4,51 +4,51 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 
 const plans = [
   {
-    name: "Explorer",
+    name: "Starter",
     price: "$0",
     period: "/month",
-    description: "For newcomers starting their journey into digital assets.",
+    description: "Perfect for those new to crypto. Secure and easy to use.",
     features: [
-      { text: "Up to $1,000 in monthly trades", included: true },
-      { text: "Secure multi-coin wallet", included: true },
-      { text: "Access to 20+ cryptocurrencies", included: true },
-      { text: "Community forum support", included: true },
-      { text: "Advanced charting tools", included: false },
-      { text: "Priority support queue", included: false },
+      { text: "Up to $1,500 in monthly trade volume", included: true },
+      { text: "Secure MPC wallet", included: true },
+      { text: "Access to 25+ core assets", included: true },
+      { text: "Standard email support", included: true },
+      { text: "API Access", included: false },
+      { text: "Dedicated account representative", included: false },
     ],
-    cta: "Start Exploring",
+    cta: "Get Started for Free",
     isPopular: false,
   },
   {
-    name: "Trader Pro",
-    price: "$29",
+    name: "Professional",
+    price: "$49",
     period: "/month",
-    description: "For active traders demanding performance and advanced tools.",
+    description: "For the serious trader who needs advanced tools and lower fees.",
     features: [
       { text: "Unlimited trading volume", included: true },
-      { text: "Advanced portfolio analytics & reporting", included: true },
-      { text: "Full access to all 50+ digital assets", included: true },
-      { text: "Priority email & chat support", included: true },
-      { text: "Reduced trading fees (0.1% maker / 0.2% taker)", included: true },
-      { text: "API access for trading bots", included: true },
+      { text: "Advanced charting and analytical tools", included: true },
+      { text: "Full access to all 50+ assets", included: true },
+      { text: "Priority chat & email support (24-hour SLA)", included: true },
+      { text: "REST & WebSocket API access", included: true },
+      { text: "Reduced fees (0.05% maker / 0.1% taker)", included: true },
     ],
-    cta: "Upgrade to Pro",
+    cta: "Go Professional",
     isPopular: true,
   },
   {
-    name: "Institutional Prime",
+    name: "Enterprise",
     price: "Custom",
     period: "",
-    description: "Tailored solutions for funds, family offices, and businesses.",
+    description: "Bespoke solutions for institutions and high-net-worth clients.",
     features: [
-      { text: "Dedicated account manager & 24/7 support line", included: true },
-      { text: "High-throughput API & FIX connectivity", included: true },
-      { text: "OTC (Over-the-Counter) execution desk", included: true },
-      { text: "Bespoke custody and sub-account solutions", included: true },
-      { text: "Custom compliance and audit reporting", included: true },
-      { text: "Deep liquidity and block trading", included: true },
+      { text: "Dedicated account director & 24/7 direct line", included: true },
+      { text: "Co-located servers & high-throughput FIX API", included: true },
+      { text: "White-glove OTC execution services", included: true },
+      { text: "Segregated custody & sub-account management", included: true },
+      { text: "On-demand compliance and audit support", included: true },
+      { text: "Tailored fee structures and deep liquidity", included: true },
     ],
-    cta: "Contact Institutional Sales",
+    cta: "Talk to Sales",
     isPopular: false,
   },
 ];
@@ -58,12 +58,12 @@ export default function Pricing() {
     <section id="pricing" className="bg-secondary/50">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Pricing Plans</div>
+          <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Pricing Tiers</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            A Plan for Every Ambition
+            Transparent Pricing for Every Strategy
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Choose the plan that aligns with your financial goals. We offer straightforward, transparent pricing with no hidden fees, designed for everyone from the casual investor to the institutional powerhouse.
+            Our pricing is as transparent as our platform. No hidden costs, no complex calculations. Just clear, simple tiers designed to scale with your activity and ambitions.
           </p>
         </div>
         <div className="mx-auto mt-12 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start">

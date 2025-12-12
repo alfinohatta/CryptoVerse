@@ -48,21 +48,21 @@ export default function TransferSimulator() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">
-            Cross-Border Payments
+            Frictionless Global Payments
           </div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Simulate Your Global Transfers
+            The Future of Cross-Border Commerce
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Experience the future of remittances. Use our real-time simulator to see how our crypto-powered rails can deliver faster, cheaper, and more transparent cross-border payments compared to traditional systems. See the cost-saving benefits and speed of our network for yourself.
+           Traditional remittance systems are slow, expensive, and opaque. Our network leverages crypto for near-instant settlement and radical transparency. Use the simulator to see how much you could save on your next international transfer.
           </p>
         </div>
 
         <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-1">
           <Card>
             <CardHeader>
-              <CardTitle>Estimate Your Transfer</CardTitle>
-              <CardDescription>Enter your transfer details to get a real-time cost and speed estimate. No commitment required.</CardDescription>
+              <CardTitle>Transfer Cost Estimator</CardTitle>
+              <CardDescription>Get a real-time quote for your international transfer. See the savings and speed of crypto-powered payments firsthand.</CardDescription>
             </CardHeader>
             <CardContent>
               <Form {...form}>
@@ -138,7 +138,7 @@ export default function TransferSimulator() {
                     )}
                   />
                   <Button type="submit" className="w-full">
-                    Simulate Transfer
+                    Calculate Transfer
                   </Button>
                 </form>
               </Form>

@@ -3,19 +3,19 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 
 const openPositions = [
   {
-    title: "Lead Protocol Engineer (Security)",
+    title: "Senior Smart Contract Auditor",
     location: "Remote (LATAM)",
-    description: "Architect and fortify the core blockchain infrastructure that secures millions in user assets. Drive innovation in protocol-level security and scalability.",
+    description: "Lead security reviews of complex DeFi protocols. You'll be responsible for identifying vulnerabilities and ensuring the safety of user funds across the ecosystem.",
   },
   {
-    title: "Growth Marketing Manager (DeFi)",
-    location: "Buenos Aires, Argentina",
-    description: "Craft and execute data-driven marketing strategies to accelerate the adoption of our groundbreaking DeFi products. You'll own the user acquisition funnel from top to bottom.",
+    title: "Head of LatAm Expansion (Brazil)",
+    location: "São Paulo, Brazil",
+    description: "Drive our market entry and growth strategy in Brazil. You will build our local team, navigate the regulatory environment, and establish key partnerships.",
   },
   {
-    title: "Senior Product Designer (Mobile)",
-    location: "Mexico City, Mexico",
-    description: "Take the helm of our mobile user experience. You'll lead the design of an intuitive, elegant, and powerful mobile platform that delights users at every tap and swipe.",
+    title: "Quantitative Trader (Crypto)",
+    location: "Remote",
+    description: "Design and deploy high-frequency trading strategies on our platform and across various DeFi venues. A deep understanding of market microstructure and statistical arbitrage is required.",
   }
 ];
 
@@ -25,12 +25,12 @@ export default function Careers() {
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-10 lg:grid-cols-1">
           <div className="space-y-4 text-center">
-            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Join Our Team</div>
+            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Build With Us</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-              Innovate at the Forefront of Finance
+              Define the Future of Finance
             </h2>
             <p className="max-w-[600px] mx-auto text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              We are a collective of relentless problem-solvers, creative thinkers, and passionate builders united by a mission to revolutionize finance. If you're driven by challenge and inspired by the potential of blockchain, your next career-defining opportunity awaits at CryptoVerse.
+              We are a team of first-principles thinkers tackling some of the most complex challenges in finance and technology. If you are driven to build, innovate, and create lasting impact, we want to hear from you.
             </p>
           </div>
           <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 md:grid-cols-3 mt-8">
@@ -47,7 +47,7 @@ export default function Careers() {
             ))}
           </div>
            <div className="text-center">
-              <Button>Explore All Opportunities</Button>
+              <Button>View All Open Roles</Button>
            </div>
         </div>
       </div>

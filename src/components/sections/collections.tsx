@@ -9,12 +9,12 @@ import {
 } from "@/components/ui/card";
 
 const tokens = [
-  { name: "Bitcoin", symbol: "BTC", description: "The bedrock of the digital economy, serving as a decentralized store of value and a hedge against inflation." },
-  { name: "Ethereum", symbol: "ETH", description: "The world computer, a global, open-source platform for decentralized applications and the engine of DeFi and NFTs." },
-  { name: "USD Coin", symbol: "USDC", description: "A fully reserved digital dollar, offering stability and seamless integration between traditional and crypto finance." },
-  { name: "Chainlink", symbol: "LINK", description: "The essential oracle network that securely connects smart contracts to real-world data, events, and payments." },
-  { name: "Polygon", symbol: "MATIC", description: "A Layer-2 scaling solution for Ethereum, enabling faster transactions and lower fees for a thriving dApp ecosystem." },
-  { name: "Uniswap", symbol: "UNI", description: "A leading decentralized exchange (DEX) protocol that facilitates automated, permissionless token swaps." },
+  { name: "Bitcoin", symbol: "BTC", description: "The original digital gold and the most secure, decentralized monetary network in history. A proven store of value." },
+  { name: "Ethereum", symbol: "ETH", description: "The global settlement layer for decentralized applications, powering the next generation of the internet (Web3)." },
+  { name: "USD Coin", symbol: "USDC", description: "A regulated, fully-reserved digital dollar, providing a stable bridge between fiat and the crypto economy." },
+  { name: "Solana", symbol: "SOL", description: "A high-performance blockchain designed for scale, enabling developers to build crypto apps for mass adoption." },
+  { name: "Avalanche", symbol: "AVAX", description: "An open, programmable smart contracts platform for decentralized applications with near-instant transaction finality." },
+  { name: "Aave", symbol: "AAVE", description: "A leading decentralized liquidity protocol where users can lend, borrow, and earn interest on crypto assets." },
 ];
 
 export default function Collections() {
@@ -23,13 +23,13 @@ export default function Collections() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">
-            Curated Token Collections
+            Vetted Digital Assets
           </div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Navigate the Digital Asset Frontier
+            Explore the Digital Asset Landscape
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            We provide access to a thoughtfully selected portfolio of digital assets, from foundational protocols to innovative DeFi legos. Discover the technology and utility shaping the future of finance.
+            Our listings undergo a rigorous diligence process, focusing on liquidity, security, and long-term utility. We provide access to premier assets that form the backbone of the decentralized economy.
           </p>
         </div>
         <div className="mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 mt-12">
