@@ -6,24 +6,33 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 const testimonials = [
   {
     name: "Carlos R.",
     role: "Software Developer, Mexico",
-    text: "CryptoVerse made my first crypto investment a breeze. The 3D visuals are not just cool, they're actually helpful for understanding the ecosystem. Highly recommended!",
+    text: "CryptoVerse made my first crypto investment an absolute breeze. The platform is so intuitive. What used to feel intimidating now feels accessible and straightforward. Highly recommended!",
+    avatar: "CR",
   },
   {
     name: "Sofia L.",
-    role: "Freelancer, Argentina",
-    text: "The cross-border transfer simulator is a game-changer. I can finally predict fees and rates accurately before sending money abroad. The integration with Buenbit is seamless.",
+    role: "Freelance Designer, Argentina",
+    text: "The cross-border transfer feature is a game-changer for me. I receive payments from international clients, and CryptoVerse gives me a fast, low-cost way to manage my earnings. The integration with Buenbit is seamless.",
+    avatar: "SL",
   },
   {
     name: "Mateo G.",
     role: "Day Trader, Peru",
-    text: "As an active trader, I need a platform that's fast and reliable. CryptoVerse delivers. The AI summaries for new tokens save me hours of research time each week.",
+    text: "As an active trader, I need a platform that's fast, reliable, and has deep liquidity. CryptoVerse delivers on all fronts. The advanced charting tools and low latency execution give me the edge I need.",
+    avatar: "MG",
   },
+  {
+    name: "Isabella P.",
+    role: "Small Business Owner, Mexico",
+    text: "Using stablecoins on CryptoVerse has simplified my business's finances. Managing payments and holding value without worrying about local currency fluctuations has been incredibly valuable.",
+    avatar: "IP",
+  }
 ];
 
 export default function Testimonials() {
@@ -35,10 +44,10 @@ export default function Testimonials() {
             Testimonials
           </div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            What Our Users Say
+            From the CryptoVerse Community
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Hear from real people who use CryptoVerse to manage their digital assets.
+            Hear from real people in Latin America who use CryptoVerse to navigate the world of digital assets and build their financial future.
           </p>
         </div>
 
@@ -49,17 +58,17 @@ export default function Testimonials() {
           <CarouselContent>
             {testimonials.map((testimonial, index) => {
                 return (
-                    <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                    <CarouselItem key={index} className="md:basis-1/2">
                         <div className="p-1 h-full">
                         <Card className="flex flex-col justify-between h-full">
-                            <CardContent className="pt-6">
+                            <CardContent className="pt-6 text-lg">
                             <p className="text-muted-foreground">
                                 "{testimonial.text}"
                             </p>
                             </CardContent>
                             <div className="flex items-center gap-4 p-6 pt-0">
                                 <Avatar>
-                                    <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                                    <AvatarFallback>{testimonial.avatar}</AvatarFallback>
                                 </Avatar>
                                 <div>
                                     <p className="font-semibold">{testimonial.name}</p>

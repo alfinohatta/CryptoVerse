@@ -5,15 +5,16 @@ import {
   CardContent,
   CardHeader,
   CardTitle,
+  CardDescription,
 } from "@/components/ui/card";
 
 const tokens = [
-  { name: "Bitcoin", symbol: "BTC" },
-  { name: "Ethereum", symbol: "ETH" },
-  { name: "Solana", symbol: "SOL" },
-  { name: "Cardano", symbol: "ADA" },
-  { name: "Tether", symbol: "USDT" },
-  { name: "Dogecoin", symbol: "DOGE" },
+  { name: "Bitcoin", symbol: "BTC", description: "The original cryptocurrency, a decentralized digital store of value." },
+  { name: "Ethereum", symbol: "ETH", description: "A platform for decentralized applications and smart contracts." },
+  { name: "Solana", symbol: "SOL", description: "A high-performance blockchain supporting scalable dApps." },
+  { name: "Cardano", symbol: "ADA", description: "A proof-of-stake blockchain focused on sustainability and scalability." },
+  { name: "Tether", symbol: "USDT", description: "A stablecoin pegged to the value of the US Dollar." },
+  { name: "Dogecoin", symbol: "DOGE", description: "An open-source, peer-to-peer digital currency, favored by Shiba Inus worldwide." },
 ];
 
 export default function Collections() {
@@ -25,13 +26,13 @@ export default function Collections() {
             Token Collections
           </div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Interactive Crypto Showcase
+            Explore the Digital Asset Universe
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Explore and learn about various cryptocurrencies.
+            Dive deep into a curated selection of leading cryptocurrencies. Learn about their unique properties and potential.
           </p>
         </div>
-        <div className="mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mt-12">
+        <div className="mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 mt-12">
           {tokens.map((token) => {
             return (
               <Card
@@ -39,10 +40,10 @@ export default function Collections() {
                 className="text-center flex flex-col justify-between"
               >
                 <CardHeader>
-                  <CardTitle className="mt-4">{token.name}</CardTitle>
+                  <CardTitle className="mt-4">{token.name} ({token.symbol})</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground">{token.symbol}</p>
+                  <CardDescription>{token.description}</CardDescription>
                 </CardContent>
               </Card>
             );
