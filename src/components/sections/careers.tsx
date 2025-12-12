@@ -23,17 +23,15 @@ export default function Careers() {
   return (
     <section id="careers" className="bg-background py-24 md:py-32 relative overflow-hidden">
        <div
-        className="absolute inset-y-0 left-0 w-1/3 -z-10 opacity-20"
+        className="absolute inset-y-0 left-0 w-1/3 -z-10 opacity-15"
         style={{
-          backgroundImage: 'linear-gradient(to right, hsla(var(--accent)), transparent)',
-          filter: 'blur(140px)',
+          backgroundImage: 'linear-gradient(to right, hsla(var(--accent), 0.5), transparent)',
         }}
       />
         <div
-        className="absolute inset-y-0 right-0 w-1/3 -z-10 opacity-20"
+        className="absolute inset-y-0 right-0 w-1/3 -z-10 opacity-15"
         style={{
-          backgroundImage: 'linear-gradient(to left, hsla(var(--primary)), transparent)',
-          filter: 'blur(140px)',
+          backgroundImage: 'linear-gradient(to left, hsla(var(--primary), 0.5), transparent)',
         }}
       />
       <div className="container relative px-4 md:px-6">

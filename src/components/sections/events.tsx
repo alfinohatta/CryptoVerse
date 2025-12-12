@@ -32,10 +32,9 @@ export default function Events() {
   return (
     <section id="events" className="bg-background relative py-24 md:py-32 overflow-hidden">
        <div
-        className="absolute inset-0 -z-10 opacity-20"
+        className="absolute inset-0 -z-10 opacity-15"
         style={{
-          backgroundImage: 'linear-gradient(to right, hsla(var(--primary), 0.25), transparent 50%), linear-gradient(to left, hsla(var(--accent), 0.25), transparent 50%)',
-          filter: 'blur(120px)',
+          backgroundImage: 'linear-gradient(to right, hsla(var(--primary), 0.2), transparent 50%), linear-gradient(to left, hsla(var(--accent), 0.2), transparent 50%)',
         }}
       />
       <div className="container relative px-4 md:px-6">
@@ -48,10 +47,10 @@ export default function Events() {
             Masa depan keuangan bersifat kolaboratif. Bergabunglah dengan acara pilihan kami untuk belajar dari para ahli terkemuka, memperdebatkan topik-topik penting, dan terhubung dengan komunitas dinamis yang membangun Web3 di Amerika Latin.
           </p>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-16 [perspective:1200px]">
+        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-16">
           {events.map((event, i) => {
             return (
-              <Card key={event.id} className="group flex flex-col transform-gpu transition-all duration-500 hover:-translate-y-2 border bg-card/50 backdrop-blur-lg shadow-xl hover:shadow-primary/20" style={{ transform: `rotateY(${(i-1)*-4}deg)`}}>
+              <Card key={event.id} className="group flex flex-col transform-gpu transition-all duration-500 hover:-translate-y-2 border bg-card/50 backdrop-blur-lg shadow-xl hover:shadow-primary/20">
                  <div className="transform-gpu transition-transform duration-500 group-hover:scale-[1.02]">
                 <CardHeader className="flex-grow">
                   <CardTitle>{event.title}</CardTitle>

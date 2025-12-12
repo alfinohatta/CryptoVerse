@@ -4,10 +4,9 @@ export default function Partners() {
   return (
     <section id="partners" className="bg-secondary/30 py-24 md:py-32 relative overflow-hidden">
        <div
-        className="absolute inset-x-0 bottom-0 h-1/2 -z-10 opacity-35"
+        className="absolute inset-x-0 bottom-0 h-1/2 -z-10 opacity-25"
         style={{
-          backgroundImage: 'linear-gradient(to top, hsla(var(--primary), 0.25), transparent 70%)',
-          filter: 'blur(120px)',
+          backgroundImage: 'linear-gradient(to top, hsla(var(--primary), 0.2), transparent 70%)',
         }}
       />
       <div className="container relative px-4 md:px-6">
@@ -20,9 +19,9 @@ export default function Partners() {
           </p>
         </div>
         <div className="mx-auto mt-16">
-          <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16 [perspective:800px]">
+          <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16">
             {partnerLogos.map((name, i) => (
-              <div key={name} className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all text-xl font-semibold text-muted-foreground hover:text-foreground hover:scale-105 transform-gpu duration-300" style={{ textShadow: '0 0 10px hsla(var(--foreground), 0.3)', transform: `translateZ(${i*5}px)`}}>
+              <div key={name} className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all text-xl font-semibold text-muted-foreground hover:text-foreground hover:scale-105 transform-gpu duration-300" style={{ textShadow: '0 0 10px hsla(var(--foreground), 0.3)'}}>
                 {name}
               </div>
             ))}

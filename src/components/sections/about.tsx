@@ -4,9 +4,7 @@ export default function About() {
        <div
         className="absolute inset-0 -z-10 opacity-20"
         style={{
-          backgroundImage: 'radial-gradient(circle at 10% 20%, hsla(var(--primary), 0.3), transparent 30%), radial-gradient(circle at 90% 80%, hsla(var(--accent), 0.3), transparent 40%)',
-          filter: 'blur(120px) saturate(1.5)',
-          transform: 'perspective(1000px) rotateX(-20deg) scale(1.5) translateY(40%)',
+          backgroundImage: 'radial-gradient(circle at 10% 20%, hsla(var(--primary), 0.2), transparent 40%), radial-gradient(circle at 90% 80%, hsla(var(--accent), 0.2), transparent 50%)',
         }}
       />
       <div className="container relative px-4 md:px-6">

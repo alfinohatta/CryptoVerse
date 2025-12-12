@@ -46,11 +46,9 @@ export default function TransferSimulator() {
   return (
     <section id="transfer-simulator" className="py-24 md:py-32 bg-background relative overflow-hidden">
        <div
-        className="absolute inset-0 -z-10 opacity-30"
+        className="absolute inset-0 -z-10 opacity-20"
         style={{
-          backgroundImage: 'linear-gradient(135deg, hsla(var(--accent), 0.25) 0%, transparent 40%), linear-gradient(-135deg, hsla(var(--primary), 0.25) 60%, transparent 100%)',
-          filter: 'blur(100px)',
-          transform: 'perspective(1000px) scale(1.5) rotate(-10deg)',
+          backgroundImage: 'linear-gradient(135deg, hsla(var(--accent), 0.2), transparent 40%), linear-gradient(-135deg, hsla(var(--primary), 0.2), transparent 60%)',
         }}
       />
       <div className="container relative px-4 md:px-6">
@@ -67,8 +65,8 @@ export default function TransferSimulator() {
         </div>
 
         <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-1">
-          <Card className="shadow-2xl shadow-primary/10 border-border/20 bg-card/60 backdrop-blur-xl transform-gpu transition-all hover:shadow-primary/20" style={{ perspective: '1500px' }}>
-            <div className="transform-gpu transition-transform duration-500 hover:rotate-x-1 hover:rotate-y-1">
+          <Card className="shadow-2xl shadow-primary/10 border-border/20 bg-card/60 backdrop-blur-xl transform-gpu transition-all hover:shadow-primary/20">
+            <div className="transform-gpu transition-transform duration-500 hover:scale-[1.01]">
               <CardHeader>
                 <CardTitle>Estimator Biaya Transfer</CardTitle>
                 <CardDescription>Dapatkan penawaran real-time untuk transfer internasional Anda. Lihat penghematan dan kecepatan pembayaran bertenaga kripto secara langsung.</CardDescription>

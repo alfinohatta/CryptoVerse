@@ -57,11 +57,9 @@ export default function Pricing() {
   return (
     <section id="pricing" className="bg-secondary/30 relative py-24 md:py-32 overflow-hidden">
        <div
-        className="absolute inset-0 -z-10 opacity-15"
+        className="absolute inset-0 -z-10 opacity-10"
         style={{
-          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(var(--primary), 0.25), transparent 70%)',
-          filter: 'blur(150px) saturate(2)',
-          transform: 'perspective(1000px) scale(1.6)',
+          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(var(--primary), 0.2), transparent 70%)',
         }}
       />
       <div className="container relative px-4 md:px-6">
@@ -74,9 +72,9 @@ export default function Pricing() {
             Pilih rencana yang selaras dengan tujuan keuangan Anda. Kami menawarkan harga yang lugas dan transparan tanpa biaya tersembunyi, yang dirancang untuk semua orang mulai dari investor biasa hingga pembangkit tenaga listrik institusional.
           </p>
         </div>
-        <div className="mx-auto mt-16 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start [perspective:1500px]">
+        <div className="mx-auto mt-16 grid max-w-md grid-cols-1 gap-8 lg:max-w-5xl lg:grid-cols-3 items-start">
           {plans.map((plan) => (
-            <Card key={plan.name} className={`flex flex-col transition-all duration-300 border ${plan.isPopular ? 'border-primary shadow-2xl shadow-primary/30 -translate-y-4 bg-card' : 'bg-card/50 backdrop-blur-lg hover:shadow-xl hover:bg-card/70'}`} style={{ transformStyle: 'preserve-3d', transform: plan.isPopular ? 'rotateY(0deg)' : 'rotateY(-5deg) rotateX(2deg)' }}>
+            <Card key={plan.name} className={`flex flex-col transition-all duration-300 border ${plan.isPopular ? 'border-primary shadow-2xl shadow-primary/30 -translate-y-4 bg-card' : 'bg-card/50 backdrop-blur-lg hover:shadow-xl hover:bg-card/70'}`}>
                <div className="transform-gpu transition-transform duration-500 hover:scale-[1.03]">
               {plan.isPopular && <div className="bg-primary text-primary-foreground text-center py-1.5 text-sm font-semibold rounded-t-lg">Paling Populer</div>}
               <CardHeader className="pt-8">

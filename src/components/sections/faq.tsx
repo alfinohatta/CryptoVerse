@@ -36,11 +36,9 @@ export default function Faq() {
   return (
     <section id="faq" className="bg-secondary/30 relative py-24 md:py-32 overflow-hidden">
       <div
-        className="absolute inset-0 -z-10 opacity-50"
+        className="absolute inset-0 -z-10 opacity-25"
         style={{
-          backgroundImage: 'radial-gradient(circle at 50% 100%, hsla(var(--background), 0.8), transparent), radial-gradient(circle at 50% 100%, hsla(var(--primary), 0.15), transparent 50%)',
-          filter: 'blur(80px)',
-          transform: 'translateY(50%)',
+          backgroundImage: 'radial-gradient(circle at 50% 100%, hsla(var(--background), 0.8), transparent), radial-gradient(circle at 50% 100%, hsla(var(--primary), 0.1), transparent 50%)',
         }}
       />
       <div className="container relative px-4 md:px-6">

@@ -27,11 +27,9 @@ export default function Services() {
   return (
     <section id="services" className="relative py-24 md:py-32 bg-background">
         <div
-        className="absolute inset-0 -z-10 opacity-25"
+        className="absolute inset-0 -z-10 opacity-20"
         style={{
-          backgroundImage: 'radial-gradient(circle at 50% 0%, hsla(var(--primary), 0.25), transparent 50%), radial-gradient(circle at 50% 100%, hsla(var(--accent), 0.25), transparent 50%)',
-          filter: 'blur(120px)',
-          transform: 'perspective(1200px) rotateX(15deg) scale(1.2)',
+          backgroundImage: 'radial-gradient(circle at 50% 0%, hsla(var(--primary), 0.2), transparent 50%), radial-gradient(circle at 50% 100%, hsla(var(--accent), 0.2), transparent 50%)',
         }}
       />
        <div className="container relative px-4 md:px-6">
@@ -51,9 +49,8 @@ export default function Services() {
             <Card
               key={service.title}
               className="group transform-gpu transition-all duration-300 hover:-translate-y-2 border bg-card/60 backdrop-blur-lg shadow-xl hover:shadow-primary/20"
-              style={{ perspective: '1000px' }}
             >
-              <div className="transform-gpu transition-transform duration-500 group-hover:rotate-y-3 group-hover:scale-105">
+              <div className="transform-gpu transition-transform duration-500 group-hover:scale-105">
                 <CardHeader className="gap-4 items-center text-center">
                   <div className="p-4 bg-primary/10 rounded-full w-min group-hover:bg-primary/20 transition-colors border shadow-inner group-hover:shadow-primary/30">
                     {service.icon}

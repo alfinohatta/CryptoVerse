@@ -21,10 +21,9 @@ export default function Collections() {
   return (
     <section id="collections" className="bg-secondary/30 relative py-24 md:py-32 overflow-hidden">
        <div
-        className="absolute inset-0 -z-10 opacity-25"
+        className="absolute inset-0 -z-10 opacity-20"
         style={{
-          backgroundImage: 'radial-gradient(ellipse 80% 50% at 50% -20%, hsla(var(--primary), 0.35), transparent), radial-gradient(ellipse 80% 50% at 50% 120%, hsla(var(--accent), 0.35), transparent)',
-          filter: 'blur(140px) saturate(1.8)',
+          backgroundImage: 'radial-gradient(ellipse 80% 50% at 50% -20%, hsla(var(--primary), 0.3), transparent), radial-gradient(ellipse 80% 50% at 50% 120%, hsla(var(--accent), 0.3), transparent)',
         }}
       />
       <div className="container relative px-4 md:px-6">
@@ -39,13 +38,12 @@ export default function Collections() {
             Kami menyediakan akses ke pilihan aset digital utama yang dikurasi dengan cermat. Setiap aset menjalani proses uji tuntas yang ketat untuk memastikan memenuhi standar tinggi kami untuk keamanan, likuiditas, dan nilai ekosistem jangka panjang.
           </p>
         </div>
-        <div className="mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8 mt-12 [perspective:2000px]">
+        <div className="mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8 mt-12">
           {tokens.map((token, i) => {
             return (
               <Card
                 key={token.symbol}
                 className="group text-center flex flex-col justify-between transform-gpu transition-all duration-500 hover:-translate-y-2 border bg-card/50 backdrop-blur-md shadow-2xl hover:shadow-primary/30"
-                style={{ transform: `rotateY(${(i % 2 === 0 ? -5 : 5) * (1 - (i/tokens.length))}deg) rotateX(${(i % 3 - 1) * 3}deg)` }}
               >
                 <div className="transform-gpu transition-transform duration-500 group-hover:scale-105">
                 <CardHeader>

@@ -6,10 +6,9 @@ export default function Contact() {
   return (
     <section id="contact" className="py-24 md:py-32 bg-secondary/30 relative overflow-hidden">
        <div
-        className="absolute inset-0 -z-10 opacity-25"
+        className="absolute inset-0 -z-10 opacity-20"
         style={{
-          backgroundImage: 'radial-gradient(ellipse at 50% 0%, hsla(var(--primary), 0.35) 0px, transparent 50%), radial-gradient(ellipse at 50% 100%, hsla(var(--accent), 0.35) 0px, transparent 50%)',
-          filter: 'blur(120px)',
+          backgroundImage: 'radial-gradient(ellipse at 50% 0%, hsla(var(--primary), 0.25), transparent 50%), radial-gradient(ellipse at 50% 100%, hsla(var(--accent), 0.25), transparent 50%)',
         }}
       />
       <div className="container relative px-4 md:px-6">
