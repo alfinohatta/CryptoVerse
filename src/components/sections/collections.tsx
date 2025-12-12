@@ -20,11 +20,11 @@ const tokens = [
 export default function Collections() {
   return (
     <section id="collections" className="bg-secondary/30 relative py-24 md:py-32 overflow-hidden">
-       <div 
-        className="absolute inset-0 opacity-20"
+       <div
+        className="absolute inset-0 -z-10 opacity-25"
         style={{
-          backgroundImage: 'radial-gradient(ellipse 80% 50% at 50% -20%, hsla(var(--primary), 0.3), transparent), radial-gradient(ellipse 80% 50% at 50% 120%, hsla(var(--accent), 0.3), transparent)',
-          filter: 'blur(120px) saturate(1.2)',
+          backgroundImage: 'radial-gradient(ellipse 80% 50% at 50% -20%, hsla(var(--primary), 0.35), transparent), radial-gradient(ellipse 80% 50% at 50% 120%, hsla(var(--accent), 0.35), transparent)',
+          filter: 'blur(140px) saturate(1.8)',
         }}
       />
       <div className="container relative px-4 md:px-6">

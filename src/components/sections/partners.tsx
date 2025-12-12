@@ -1,14 +1,13 @@
-
 export default function Partners() {
   const partnerLogos = ["Blockguard", "Andean Fintech", "Latam Secure", "PagoDigital", "Innova Capital"];
 
   return (
     <section id="partners" className="bg-secondary/30 py-24 md:py-32 relative overflow-hidden">
-       <div 
-        className="absolute inset-x-0 bottom-0 h-1/2 opacity-30"
+       <div
+        className="absolute inset-x-0 bottom-0 h-1/2 -z-10 opacity-35"
         style={{
-          backgroundImage: 'linear-gradient(to top, hsla(var(--primary), 0.2), transparent 70%)',
-          filter: 'blur(100px)',
+          backgroundImage: 'linear-gradient(to top, hsla(var(--primary), 0.25), transparent 70%)',
+          filter: 'blur(120px)',
         }}
       />
       <div className="container relative px-4 md:px-6">

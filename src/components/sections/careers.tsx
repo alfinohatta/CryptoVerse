@@ -22,18 +22,18 @@ const openPositions = [
 export default function Careers() {
   return (
     <section id="careers" className="bg-background py-24 md:py-32 relative overflow-hidden">
-       <div 
-        className="absolute inset-y-0 left-0 w-1/3 opacity-15"
+       <div
+        className="absolute inset-y-0 left-0 w-1/3 -z-10 opacity-20"
         style={{
           backgroundImage: 'linear-gradient(to right, hsla(var(--accent)), transparent)',
-          filter: 'blur(120px)',
+          filter: 'blur(140px)',
         }}
       />
-        <div 
-        className="absolute inset-y-0 right-0 w-1/3 opacity-15"
+        <div
+        className="absolute inset-y-0 right-0 w-1/3 -z-10 opacity-20"
         style={{
           backgroundImage: 'linear-gradient(to left, hsla(var(--primary)), transparent)',
-          filter: 'blur(120px)',
+          filter: 'blur(140px)',
         }}
       />
       <div className="container relative px-4 md:px-6">

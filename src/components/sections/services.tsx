@@ -26,12 +26,12 @@ const services = [
 export default function Services() {
   return (
     <section id="services" className="relative py-24 md:py-32 bg-background">
-        <div 
-        className="absolute inset-0 opacity-20"
+        <div
+        className="absolute inset-0 -z-10 opacity-25"
         style={{
-          backgroundImage: 'radial-gradient(circle at 50% 0%, hsla(var(--primary), 0.2), transparent 70%), radial-gradient(circle at 50% 100%, hsla(var(--accent), 0.2), transparent 70%)',
-          filter: 'blur(80px)',
-          transform: 'perspective(1200px) rotateX(10deg) scale(1.1)'
+          backgroundImage: 'radial-gradient(circle at 50% 0%, hsla(var(--primary), 0.25), transparent 50%), radial-gradient(circle at 50% 100%, hsla(var(--accent), 0.25), transparent 50%)',
+          filter: 'blur(120px)',
+          transform: 'perspective(1200px) rotateX(15deg) scale(1.2)',
         }}
       />
        <div className="container relative px-4 md:px-6">
@@ -48,8 +48,8 @@ export default function Services() {
         </div>
         <div className="mx-auto grid max-w-5xl items-stretch gap-8 sm:grid-cols-2 md:gap-12 lg:grid-cols-3 lg:max-w-none mt-12">
           {services.map((service) => (
-            <Card 
-              key={service.title} 
+            <Card
+              key={service.title}
               className="group transform-gpu transition-all duration-300 hover:-translate-y-2 border bg-card/60 backdrop-blur-lg shadow-xl hover:shadow-primary/20"
               style={{ perspective: '1000px' }}
             >

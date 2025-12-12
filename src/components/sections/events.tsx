@@ -31,11 +31,11 @@ const events = [
 export default function Events() {
   return (
     <section id="events" className="bg-background relative py-24 md:py-32 overflow-hidden">
-       <div 
-        className="absolute inset-0 opacity-15"
+       <div
+        className="absolute inset-0 -z-10 opacity-20"
         style={{
-          backgroundImage: 'linear-gradient(to right, hsla(var(--primary), 0.2), transparent 50%), linear-gradient(to left, hsla(var(--accent), 0.2), transparent 50%)',
-          filter: 'blur(100px)',
+          backgroundImage: 'linear-gradient(to right, hsla(var(--primary), 0.25), transparent 50%), linear-gradient(to left, hsla(var(--accent), 0.25), transparent 50%)',
+          filter: 'blur(120px)',
         }}
       />
       <div className="container relative px-4 md:px-6">

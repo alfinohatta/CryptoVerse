@@ -1,13 +1,12 @@
-
 export default function About() {
   return (
     <section id="about" className="relative bg-background py-24 md:py-32 overflow-hidden">
-       <div 
-        className="absolute inset-0 opacity-10"
+       <div
+        className="absolute inset-0 -z-10 opacity-20"
         style={{
-          backgroundImage: 'radial-gradient(circle at 10% 20%, hsla(var(--accent), 0.3), transparent 50%), radial-gradient(circle at 90% 80%, hsla(var(--primary), 0.3), transparent 50%)',
-          filter: 'blur(100px)',
-          transform: 'perspective(1000px) rotateY(-20deg) scale(1.2)'
+          backgroundImage: 'radial-gradient(circle at 10% 20%, hsla(var(--primary), 0.3), transparent 30%), radial-gradient(circle at 90% 80%, hsla(var(--accent), 0.3), transparent 40%)',
+          filter: 'blur(120px) saturate(1.5)',
+          transform: 'perspective(1000px) rotateX(-20deg) scale(1.5) translateY(40%)',
         }}
       />
       <div className="container relative px-4 md:px-6">

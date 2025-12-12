@@ -56,12 +56,12 @@ const plans = [
 export default function Pricing() {
   return (
     <section id="pricing" className="bg-secondary/30 relative py-24 md:py-32 overflow-hidden">
-       <div 
-        className="absolute inset-0 opacity-10"
+       <div
+        className="absolute inset-0 -z-10 opacity-15"
         style={{
-          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(var(--primary), 0.2), transparent 70%)',
-          filter: 'blur(150px) saturate(1.5)',
-          transform: 'perspective(1000px) scale(1.5)',
+          backgroundImage: 'radial-gradient(circle at 50% 50%, hsla(var(--primary), 0.25), transparent 70%)',
+          filter: 'blur(150px) saturate(2)',
+          transform: 'perspective(1000px) scale(1.6)',
         }}
       />
       <div className="container relative px-4 md:px-6">
