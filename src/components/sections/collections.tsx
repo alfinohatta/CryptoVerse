@@ -9,12 +9,12 @@ import {
 } from "@/components/ui/card";
 
 const tokens = [
-  { name: "Bitcoin", symbol: "BTC", description: "The original digital gold and the most secure, decentralized monetary network in history. A proven store of value." },
-  { name: "Ethereum", symbol: "ETH", description: "The global settlement layer for decentralized applications, powering the next generation of the internet (Web3)." },
-  { name: "USD Coin", symbol: "USDC", description: "A regulated, fully-reserved digital dollar, providing a stable bridge between fiat and the crypto economy." },
-  { name: "Solana", symbol: "SOL", description: "A high-performance blockchain designed for scale, enabling developers to build crypto apps for mass adoption." },
-  { name: "Avalanche", symbol: "AVAX", description: "An open, programmable smart contracts platform for decentralized applications with near-instant transaction finality." },
-  { name: "Aave", symbol: "AAVE", description: "A leading decentralized liquidity protocol where users can lend, borrow, and earn interest on crypto assets." },
+  { name: "Bitcoin", symbol: "BTC", description: "The original decentralized digital currency, engineered as a peer-to-peer electronic cash system and a robust store of value." },
+  { name: "Ethereum", symbol: "ETH", description: "The foundational smart contract platform enabling decentralized applications (dApps) and the vast ecosystem of Web3." },
+  { name: "USD Coin", symbol: "USDC", description: "A highly regulated, fully-backed stablecoin offering a reliable 1:1 peg to the US Dollar, ideal for trading and commerce." },
+  { name: "Solana", symbol: "SOL", description: "A high-performance blockchain renowned for its incredible speed and low transaction costs, built for scalable dApps." },
+  { name: "Chainlink", symbol: "LINK", description: "A decentralized oracle network that securely connects smart contracts with real-world data, enabling advanced on-chain logic." },
+  { name: "Uniswap", symbol: "UNI", description: "A leading decentralized exchange (DEX) protocol that facilitates automated, non-custodial token swaps for thousands of users." },
 ];
 
 export default function Collections() {
@@ -23,13 +23,13 @@ export default function Collections() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">
-            Vetted Digital Assets
+            Curated Digital Assets
           </div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-            Explore the Digital Asset Landscape
+            Access the Pillars of the Digital Economy
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Our listings undergo a rigorous diligence process, focusing on liquidity, security, and long-term utility. We provide access to premier assets that form the backbone of the decentralized economy.
+            We provide access to a meticulously curated selection of premier digital assets. Each asset undergoes a rigorous due diligence process to ensure it meets our high standards for security, liquidity, and long-term ecosystem value.
           </p>
         </div>
         <div className="mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 mt-12">
@@ -37,14 +37,20 @@ export default function Collections() {
             return (
               <Card
                 key={token.symbol}
-                className="text-center flex flex-col justify-between"
+                className="group text-center flex flex-col justify-between transform-gpu transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/20 border-transparent bg-gradient-to-b from-card to-card/60"
               >
                 <CardHeader>
-                  <CardTitle className="mt-4">{token.name} ({token.symbol})</CardTitle>
+                  <CardTitle className="mt-4 text-2xl">{token.name} ({token.symbol})</CardTitle>
+
                 </CardHeader>
                 <CardContent>
                   <CardDescription>{token.description}</CardDescription>
                 </CardContent>
+                 <div className="p-6 pt-0 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <span className="text-sm font-semibold text-primary">
+                      Trade {token.symbol} →
+                    </span>
+                  </div>
               </Card>
             );
           })}
