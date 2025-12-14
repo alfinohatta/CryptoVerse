@@ -1,4 +1,4 @@
-# CryptoVerse Landing Page
+it # CryptoVerse Landing Page
 
 This is a modern and visually appealing landing page for CryptoVerse, a platform for buying, selling, and managing digital assets in Latin America. The project is built with Next.js and styled with Tailwind CSS, featuring a responsive design that looks great on all devices.
 
